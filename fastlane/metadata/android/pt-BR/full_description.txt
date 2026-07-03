@@ -1,0 +1,16 @@
+Team Tupiná é o app de treino, nutrição e evolução física conectado ao ecossistema Team Tupiná.
+
+Organize seus treinos, acompanhe seu progresso, registre medidas, controle peso corporal e mantenha seus dados de treino em um só lugar.
+
+Recursos principais:
+* Rotinas e sessões de treino
+* Modo academia para acompanhar o treino
+* Registro de cargas, repetições e evolução
+* Controle de peso e medidas corporais
+* Planejamento nutricional
+* Galeria e histórico de progresso
+* Integração com o backend Team Tupiná
+
+Esta versão é baseada no app open source wger e foi personalizada para a identidade visual e operação do Team Tupiná.
+
+Seus dados pertencem a você e são sincronizados com o servidor Team Tupiná configurado para a sua operação.

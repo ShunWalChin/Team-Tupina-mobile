@@ -1,0 +1,16 @@
+Team Tupina is the workout, nutrition and fitness progress app connected to the Team Tupina ecosystem.
+
+Organize workouts, track progress, log measurements, manage body weight and keep training data in one place.
+
+Main features:
+* Workout routines and sessions
+* Gym mode for guided training
+* Weight, reps and progress logs
+* Body weight and body measurements
+* Nutrition planning
+* Gallery and progress history
+* Integration with the Team Tupina backend
+
+This edition is based on the open source wger app and customized for Team Tupina branding and operations.
+
+Your data belongs to you and syncs with the Team Tupina server configured for your organization.
